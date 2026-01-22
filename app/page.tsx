@@ -49,7 +49,7 @@ export default function Home() {
             Yodafy
           </h1>
           <p className="text-lg text-saber-gold">
-            Transform lyrics into Yoda's wisdom, you shall.
+            Transform lyrics into Yoda&apos;s wisdom, you shall.
           </p>
         </header>
 
