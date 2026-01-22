@@ -7,7 +7,10 @@ interface LyricsDisplayProps {
 export function LyricsDisplay({ lyrics, error, onRetry }: LyricsDisplayProps) {
   if (error) {
     return (
-      <div className="animate-fade-in rounded-lg border border-red-500/30 bg-red-950/20 p-6 transition-all">
+      <div
+        role="alert"
+        className="animate-fade-in rounded-lg border border-red-500/30 bg-red-950/20 p-6 transition-all"
+      >
         <p className="mb-4 text-center text-red-400">{error}</p>
         {onRetry && (
           <div className="text-center">
@@ -34,7 +37,12 @@ export function LyricsDisplay({ lyrics, error, onRetry }: LyricsDisplayProps) {
   }
 
   return (
-    <div className="animate-fade-in rounded-lg border border-slate-700 bg-dark-slate p-6 transition-all">
+    <div
+      role="region"
+      aria-label="Yodafied lyrics"
+      aria-live="polite"
+      className="animate-fade-in rounded-lg border border-slate-700 bg-dark-slate p-6 transition-all"
+    >
       <pre className="whitespace-pre-wrap font-sans text-slate-200 leading-relaxed">
         {lyrics}
       </pre>
