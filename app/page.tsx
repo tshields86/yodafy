@@ -10,8 +10,10 @@ export default function Home() {
   const [lyrics, setLyrics] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const [lastSong, setLastSong] = useState<string>("");
 
   const handleSearch = async (song: string) => {
+    setLastSong(song);
     setIsLoading(true);
     setError(null);
     setLyrics(null);
@@ -59,7 +61,11 @@ export default function Home() {
           {isLoading ? (
             <LoadingState />
           ) : (
-            <LyricsDisplay lyrics={lyrics} error={error} />
+            <LyricsDisplay
+              lyrics={lyrics}
+              error={error}
+              onRetry={lastSong ? () => handleSearch(lastSong) : undefined}
+            />
           )}
         </div>
       </div>
