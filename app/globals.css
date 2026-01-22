@@ -10,6 +10,12 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Yodafy custom colors */
+  --color-yoda-green: #4ade80;
+  --color-saber-gold: #facc15;
+  --color-space-black: #0a0a0a;
+  --color-dark-slate: #1e293b;
 }
 
 @media (prefers-color-scheme: dark) {
