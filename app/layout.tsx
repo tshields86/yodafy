@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${jura.variable} font-sans antialiased`}>
+      <body className={`${jura.className} antialiased`}>
         {children}
       </body>
     </html>
