@@ -67,15 +67,6 @@ Transform song lyrics into Yoda's distinctive speech pattern. A fun, Star Wars-t
 2. Click "Yodafy" or press Enter
 3. Read the lyrics transformed into Yoda's speech pattern
 
-## Deployment
-
-### Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Import the repository in [Vercel](https://vercel.com)
-3. Add your environment variables in the Vercel dashboard
-4. Deploy
-
 ## Project Structure
 
 ```
@@ -96,7 +87,3 @@ yodafy/
 └── public/
     └── yoda.png               # Yoda image
 ```
-
-## License
-
-MIT
