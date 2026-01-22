@@ -11,7 +11,7 @@ export function YodaImage() {
   }
 
   return (
-    <div className="pointer-events-none fixed bottom-0 right-0 z-10 opacity-80 sm:opacity-100">
+    <div className="pointer-events-none fixed bottom-0 right-0 z-10 animate-float opacity-80 sm:opacity-100">
       <Image
         src="/yoda.png"
         alt="Yoda"
