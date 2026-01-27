@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Jura } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
 const jura = Jura({
@@ -22,6 +23,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${jura.className} antialiased`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
